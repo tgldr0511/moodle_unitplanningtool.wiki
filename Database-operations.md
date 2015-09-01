@@ -15,3 +15,4 @@ course_fee | int(10), null | fee associated with the course
 proposal_short | binary | indicating if the proposal is a first-time proposal or not
 
 ### The plugin also pulls information from the moodle db:
+save_form.php - pulls the instructor name, title of the course by selecting with the course_id generated from the form.
