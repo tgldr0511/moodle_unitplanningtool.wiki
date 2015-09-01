@@ -1,9 +1,6 @@
-Database schema of the block:
-Table Field | Data Type | Specification 
+The database of the block is called block_unitplanningtool and changes to the db can be made by using the XMLDB editor on moodle and the upgrade.php for db upgrades generated with the editor. 
 
-wiki - db schema - table fields table
-which db pulls info from?
-
+### Database schema of the block:
 
 Table Field | Data Type | Specification 
 --- | --- | ---
@@ -16,3 +13,5 @@ seating_cap | int(5) | upper limit of the student enrollment
 date | date | date that the course has been added
 course_fee | int(10), null | fee associated with the course
 proposal_short | binary | indicating if the proposal is a first-time proposal or not
+
+### The plugin also pulls information from the moodle db:
